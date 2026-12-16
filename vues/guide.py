@@ -24,12 +24,12 @@ from modules.dashboard import nouvel_element
 from modules.graphiques import AGREGATIONS, PERIODES, TYPES_GRAPHIQUES, titre_automatique
 from modules.guide import conversation, evenements, guidage, moteur
 from modules.guide.conversation import PALETTE_GUIDE
-from modules.guide.llm_groq import client_groq, lire_configuration
+from modules.guide.llm_groq import client_groq
 from modules.guide.plan import OPERATIONS_PREPARATION, PAGES
 from modules.kpi import CALCULS
 from modules.ml import ErreurML, entrainer_et_comparer, modeles_par_defaut
 from modules.preparation import CASSES, METHODES_ABERRANTES, METHODES_MANQUANTS, TYPES, decrire_etape
-from vues import commun
+from vues import assistant_ia, commun
 
 
 CLE_GUIDE = "guide"
@@ -54,7 +54,7 @@ def obtenir_llm():
     """
     if "llm_de_test" in st.session_state:
         return st.session_state["llm_de_test"]
-    cle, modele = lire_configuration(st.secrets)
+    cle, modele, _ = assistant_ia.cle_active()   # clé collée dans l'app, sinon secrets.toml, sinon variable d'env.
     return client_groq(cle, modele) if cle else None
 
 
@@ -276,6 +276,9 @@ def entete(guide: dict, llm):
         st.caption(":orange[:material/cloud_off:] IA momentanément indisponible : mode sans IA")
     else:
         st.caption(":material/cloud_off: Mode sans IA (parcours guidé)")
+        if llm is None:
+            st.caption("Pour activer l'assistant IA, collez une clé Groq gratuite dans le volet « Assistant IA "
+                       "(optionnel) » de la barre latérale.")
 
 
 def progression(guide: dict):

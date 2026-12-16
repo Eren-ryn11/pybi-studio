@@ -19,7 +19,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from vues import autopilote, commun, guide
+from vues import assistant_ia, autopilote, commun, guide
 
 
 # Dossier du projet (pour trouver les images quel que soit le dossier de lancement).
@@ -71,6 +71,7 @@ with st.sidebar:
     else:
         mode_autopilote = st.toggle("Mode Autopilote", key=autopilote.CLE_MODE,
                                     help="L'application fait toute l'analyse elle-même, étape par étape.")
+    assistant_ia.afficher_volet()   # clé Groq facultative, gardée en mémoire de la session seulement
 
 if mode_autopilote or autopilote.en_lecture():
     # Même disposition que le guide ; le panneau est dessiné AVANT la page : il charge l'état de l'étape affichée

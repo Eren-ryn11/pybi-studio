@@ -34,7 +34,7 @@ def section_ia(rapport: dict) -> dict:
     llm = guide.obtenir_llm()
     if llm is None:
         st.caption(":material/rule: Textes écrits par des règles Python (mode sans IA). Pour proposer une "
-                   "reformulation, ajoute GROQ_API_KEY dans .streamlit/secrets.toml.")
+                   "reformulation, collez une clé Groq dans le volet « Assistant IA » de la barre latérale.")
         return rapport
 
     cle = f"story_ia_{st.session_state.get(commun.CLE_VERSION, 0)}"  # une reformulation par version des données

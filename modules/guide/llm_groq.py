@@ -4,7 +4,9 @@ Appel à l'IA Groq (API gratuite, compatible OpenAI).
 Ce module ne dépend PAS de Streamlit.
 
 Règles de sécurité :
-- la clé API vient de .streamlit/secrets.toml (jamais écrite dans le code) ;
+- la clé API est cherchée dans cet ordre (choisir_cle) : 1) clé collée dans l'application (mémoire de la
+  session seulement, jamais écrite sur disque), 2) .streamlit/secrets.toml, 3) variable d'environnement
+  GROQ_API_KEY ; sinon : mode sans IA. Elle n'est jamais écrite dans le code ni dans un message d'erreur ;
 - on n'envoie que des noms de colonnes, des types et des statistiques, jamais les lignes du fichier ;
 - l'IA doit répondre UNIQUEMENT en JSON : {"message": "...", "action": {...} ou null} ;
 - sa réponse n'est jamais exécutée telle quelle : l'action passe par actions.valider_action.
@@ -22,6 +24,8 @@ from modules.guide.actions import ACTIONS_AUTORISEES
 
 
 URL_GROQ = "https://api.groq.com/openai/v1/chat/completions"
+URL_MODELES = "https://api.groq.com/openai/v1/models"   # appel minimal pour tester une clé (ne consomme rien)
+DELAI_TEST = 10         # secondes pour le test de la clé
 MODELE_PAR_DEFAUT = "llama-3.3-70b-versatile"   # modèle gratuit ; modifiable dans secrets.toml (GROQ_MODELE)
 DELAI_MAX = 20          # secondes : au-delà, on abandonne et on passe en mode sans IA
 MAX_MESSAGES_HISTORIQUE = 8
@@ -34,6 +38,49 @@ class ErreurLLM(Exception):
     def __init__(self, message: str, code: str):
         super().__init__(message)
         self.code = code
+
+
+# D'où vient la clé active (affiché dans le volet « Assistant IA »)
+SOURCES = {"session": "clé collée dans l'application", "secrets": "fichier .streamlit/secrets.toml",
+           "environnement": "variable d'environnement GROQ_API_KEY"}
+
+
+def choisir_cle(cle_session: str | None, secrets, environnement) -> tuple[str | None, str, str | None]:
+    """
+    La clé à utiliser, dans l'ordre : 1) collée dans l'app, 2) secrets.toml, 3) variable d'environnement.
+    secrets : st.secrets (ou un dictionnaire) ; environnement : os.environ (ou un dictionnaire).
+    Renvoie (clé ou None, modèle, source ou None).
+    """
+    cle_secrets, modele = lire_configuration(secrets)
+    for cle, source in [(cle_session, "session"), (cle_secrets, "secrets"),
+                        (environnement.get("GROQ_API_KEY"), "environnement")]:
+        if cle and cle.strip():
+            return cle.strip(), modele, source
+    return None, modele, None
+
+
+def tester_cle(cle: str, envoyer=None) -> None:
+    """
+    UN appel minimal à Groq (la liste des modèles : ne consomme aucun quota de texte) pour vérifier la clé.
+    Ne renvoie rien si la clé marche ; sinon lève ErreurLLM avec un message clair (sans jamais la clé).
+    envoyer : la fonction d'envoi HTTP (remplacée par une fausse fonction dans les tests).
+    """
+    if not cle or not cle.strip():
+        raise ErreurLLM("Collez d'abord une clé Groq dans le champ.", "cle_absente")
+    envoyer = envoyer or requests.get
+    try:
+        reponse = envoyer(URL_MODELES, headers={"Authorization": f"Bearer {cle.strip()}"}, timeout=DELAI_TEST)
+    except requests.Timeout:
+        raise ErreurLLM(f"Groq n'a pas répondu en {DELAI_TEST} secondes : réessayez.", "reseau")
+    except requests.RequestException:
+        raise ErreurLLM("Impossible de joindre Groq : vérifiez votre connexion internet.", "reseau")
+    if reponse.status_code in (401, 403):
+        raise ErreurLLM("Clé invalide : Groq l'a refusée. Vérifiez que vous l'avez copiée en entier.", "cle_refusee")
+    if reponse.status_code == 429:
+        raise ErreurLLM("Limite d'utilisation gratuite de Groq atteinte : réessayez dans une minute.", "limite")
+    if reponse.status_code >= 400:
+        raise ErreurLLM(f"Le service Groq a renvoyé une erreur ({reponse.status_code}) : réessayez plus tard.",
+                        "service")
 
 
 def lire_configuration(secrets) -> tuple[str | None, str]:
@@ -107,7 +154,8 @@ def appeler_groq(messages: list[dict], cle: str | None, modele: str = MODELE_PAR
     envoyer : la fonction d'envoi HTTP (remplacée par une fausse fonction dans les tests).
     """
     if not cle:
-        raise ErreurLLM("Aucune clé API Groq : ajoute GROQ_API_KEY dans .streamlit/secrets.toml.", "cle_absente")
+        raise ErreurLLM("Aucune clé API Groq : collez-en une dans le volet « Assistant IA » de la barre latérale.",
+                        "cle_absente")
     try:
         reponse = envoyer(
             URL_GROQ,
@@ -118,13 +166,13 @@ def appeler_groq(messages: list[dict], cle: str | None, modele: str = MODELE_PAR
         )
     except requests.Timeout:
         raise ErreurLLM(f"L'IA n'a pas répondu en {DELAI_MAX} secondes.", "reseau")
-    except requests.ConnectionError:
+    except requests.RequestException:
         raise ErreurLLM("Impossible de joindre l'IA Groq : vérifie ta connexion internet.", "reseau")
 
     if reponse.status_code == 429:
         raise ErreurLLM("Limite d'utilisation gratuite de Groq atteinte : réessaie dans une minute.", "limite")
     if reponse.status_code in (401, 403):
-        raise ErreurLLM("La clé API Groq est refusée : vérifie GROQ_API_KEY dans .streamlit/secrets.toml.",
+        raise ErreurLLM("La clé API Groq est refusée : vérifie-la dans le volet « Assistant IA » (ou secrets.toml).",
                         "cle_refusee")
     if reponse.status_code >= 400:
         raise ErreurLLM(f"Le service Groq a renvoyé une erreur ({reponse.status_code}).", "service")

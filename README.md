@@ -41,6 +41,7 @@ pybi-studio/
 │   ├── machine_learning.py # parcours guidé : cible (type de problème détecté, modifiable), colonnes, entraînement, équations w1, w2… et schémas, prédiction
 │   ├── quiz.py             # quiz sur ses propres données : 3 niveaux, correction immédiate, score, « Montre-moi »
 │   ├── autopilote.py       # Mode Autopilote : panneau, lecteur bleu fixé en bas, gestes rejoués, questions, avance automatique
+│   ├── assistant_ia.py     # volet « Assistant IA » : clé Groq collée, testée, gardée en mémoire de session (pas une page)
 │   └── guide.py            # panneau du guide (colonne de droite fixe) + exécution des actions
 ├── modules/                # logique pure, indépendante de l'interface
 │   ├── chargement.py       # lecture CSV / Excel / JSON, détection séparateur et encodage
@@ -120,14 +121,31 @@ python tests/verifier_json.py       # import JSON : formats, aplatissement recal
 python tests/verifier_graphiques.py # graphiques 3D / multi-variables : grille recalculée, surface de prédiction, dashboard
 python tests/verifier_quiz.py       # quiz : chaque bonne réponse recalculée à la main, règles des QCM, IA, page
 python tests/verifier_correlations.py # type de problème, modèles pénalisés, corrélations recalculées à la main, guide, pages
+python tests/verifier_assistant_ia.py # clé Groq : ordre de recherche, 401 / 429 / hors ligne simulés, effacement, aucune fuite
 # Dans Chrome (nécessite playwright), application lancée sur le port 8599 :
 python tests/verifier_autopilote_navigateur.py http://localhost:8599 captures/
 ```
 
+## Assistant IA
+
+L'application fonctionne **entièrement sans clé** (guide scripté, questions à choix multiples, textes écrits
+par des règles). Pour activer l'assistant IA :
+
+1. créer une clé gratuite sur [console.groq.com/keys](https://console.groq.com/keys) ;
+2. la coller dans le volet **« Assistant IA (optionnel) »** de la barre latérale, puis cliquer sur
+   **Tester et activer** (un seul petit appel à Groq vérifie la clé).
+
+La clé n'est **pas enregistrée** : elle reste en mémoire pendant la session et disparaît quand on ferme ou
+recharge la page (jamais écrite sur disque, ni dans le journal, ni dans une sauvegarde ou un export).
+Le bouton **Effacer la clé** revient au mode sans IA.
+
+Ordre de recherche de la clé : 1) clé collée dans l'application, 2) `.streamlit/secrets.toml`,
+3) variable d'environnement `GROQ_API_KEY`, sinon mode sans IA.
+
 ## Mode guide et IA (facultative)
 
 Le guide fonctionne **sans IA** (parcours scripté, questions à choix multiples).
-Pour activer l'IA Groq (gratuite), copier `.streamlit/secrets.toml.example` en `.streamlit/secrets.toml`
+Autre méthode pour activer l'IA Groq : copier `.streamlit/secrets.toml.example` en `.streamlit/secrets.toml`
 (ce fichier est exclu de git) et y mettre sa clé :
 
 ```toml
@@ -164,4 +182,5 @@ d'une étape passée permet d'y revenir.
 - [x] Phase 3, graphiques 3D et multi-variables (`python tests/verifier_graphiques.py`)
 - [x] Phase 3, mode Quiz (`python tests/verifier_quiz.py`)
 - [x] Type de problème détecté (classification / régression, modifiable), Ridge / Lasso / ElasticNet en logistique pénalisée, comparateur allégé, onglet Corrélations (`python tests/verifier_correlations.py`)
+- [x] Clé Groq saisie dans l'application, en mémoire de session seulement (`python tests/verifier_assistant_ia.py`)
 - [x] Thème clair / sombre (menu ⋮ → Settings)
