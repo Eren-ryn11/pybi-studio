@@ -1,0 +1,4695 @@
+{
+  "source": "Exemple PyBI Studio",
+  "version": 2,
+  "data": {
+    "clients": [
+      {
+        "id": "C0078",
+        "age": 26,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 1
+        },
+        "achats": [
+          36.69,
+          18.84,
+          30.03,
+          20.3,
+          55.63
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 10.0
+      },
+      {
+        "id": "C0015",
+        "age": 69,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 30
+        },
+        "achats": [
+          14.56,
+          73.98,
+          41.27,
+          7.94,
+          50.61
+        ],
+        "centres_interet": [],
+        "satisfaction": 7.8
+      },
+      {
+        "id": "C0065",
+        "age": 71,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 9
+        },
+        "achats": [],
+        "centres_interet": [],
+        "satisfaction": 2.9
+      },
+      {
+        "id": "C0127",
+        "age": 33,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 52
+        },
+        "achats": [
+          70.99,
+          19.23,
+          36.43,
+          36.2
+        ],
+        "centres_interet": [
+          "cuisine",
+          "sport"
+        ],
+        "satisfaction": null
+      },
+      {
+        "id": "C0003",
+        "age": 55,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 11
+        },
+        "achats": [],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 6.2
+      },
+      {
+        "id": "C0141",
+        "age": 26,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 51
+        },
+        "achats": [
+          26.33,
+          79.47
+        ],
+        "centres_interet": [
+          "musique",
+          "sport",
+          "voyage"
+        ],
+        "satisfaction": 6.0
+      },
+      {
+        "id": "C0154",
+        "age": 65,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 2
+        },
+        "achats": [
+          16.31,
+          44.95,
+          54.79,
+          8.95
+        ],
+        "centres_interet": [
+          "musique"
+        ],
+        "satisfaction": 5.5
+      },
+      {
+        "id": "C0172",
+        "age": 67,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 54
+        },
+        "achats": [
+          64.62,
+          58.6,
+          59.48
+        ],
+        "centres_interet": [],
+        "satisfaction": 5.3
+      },
+      {
+        "id": "C0024",
+        "age": 66,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 32
+        },
+        "achats": [
+          43.89,
+          15.14
+        ],
+        "centres_interet": [
+          "cuisine",
+          "sport"
+        ],
+        "satisfaction": 6.4
+      },
+      {
+        "id": "C0106",
+        "age": 34,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 13
+        },
+        "achats": [
+          56.59,
+          21.61,
+          43.68
+        ],
+        "centres_interet": [
+          "cuisine",
+          "musique"
+        ],
+        "satisfaction": 4.5
+      },
+      {
+        "id": "C0143",
+        "age": 38,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 48
+        },
+        "achats": [
+          31.04
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": 7.3
+      },
+      {
+        "id": "C0022",
+        "age": 48,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 33
+        },
+        "achats": [
+          55.12,
+          50.28,
+          44.41,
+          33.56
+        ],
+        "centres_interet": [],
+        "satisfaction": 9.0
+      },
+      {
+        "id": "C0118",
+        "age": 38,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 37
+        },
+        "achats": [
+          18.71,
+          38.52,
+          199.55
+        ],
+        "centres_interet": [
+          "cuisine",
+          "musique"
+        ],
+        "satisfaction": 7.8
+      },
+      {
+        "id": "C0028",
+        "age": 53,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 32
+        },
+        "achats": [
+          39.01,
+          135.91
+        ],
+        "centres_interet": [
+          "lecture",
+          "musique"
+        ],
+        "satisfaction": 7.2
+      },
+      {
+        "id": "C0005",
+        "age": 54,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 40
+        },
+        "achats": [
+          45.91,
+          25.63,
+          77.93
+        ],
+        "centres_interet": [
+          "musique"
+        ],
+        "satisfaction": 5.3
+      },
+      {
+        "id": "C0136",
+        "age": null,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 2
+        },
+        "achats": [
+          53.96
+        ],
+        "centres_interet": [],
+        "satisfaction": null
+      },
+      {
+        "id": "C0052",
+        "age": 64,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 28
+        },
+        "achats": [
+          67.04,
+          37.27
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 5.0
+      },
+      {
+        "id": "C0170",
+        "age": 34,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 19
+        },
+        "achats": [
+          86.44,
+          27.07
+        ],
+        "centres_interet": [
+          "musique"
+        ],
+        "satisfaction": 7.3
+      },
+      {
+        "id": "C0011",
+        "age": 73,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 20
+        },
+        "achats": [
+          32.72
+        ],
+        "centres_interet": [
+          "musique",
+          "sport",
+          "voyage"
+        ],
+        "satisfaction": 5.7
+      },
+      {
+        "id": "C0060",
+        "age": 62,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 53
+        },
+        "achats": [
+          116.74,
+          9.19,
+          18.48,
+          57.36
+        ],
+        "centres_interet": [],
+        "satisfaction": 5.0
+      },
+      {
+        "id": "C0178",
+        "age": 65,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 25
+        },
+        "achats": [
+          13.55,
+          20.63,
+          152.95,
+          22.54
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 6.2
+      },
+      {
+        "id": "C0149",
+        "age": null,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 39
+        },
+        "achats": [
+          131.06,
+          64.34,
+          16.63,
+          33.73
+        ],
+        "centres_interet": [
+          "musique"
+        ],
+        "satisfaction": 8.0
+      },
+      {
+        "id": "C0181",
+        "age": 54,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 34
+        },
+        "achats": [
+          41.5,
+          45.92,
+          23.61,
+          70.84,
+          98.49
+        ],
+        "centres_interet": [
+          "cuisine",
+          "voyage"
+        ],
+        "satisfaction": 5.6
+      },
+      {
+        "id": "C0166",
+        "age": 36,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 30
+        },
+        "achats": [],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 3.5
+      },
+      {
+        "id": "C0132",
+        "age": 50,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 20
+        },
+        "achats": [
+          25.75
+        ],
+        "centres_interet": [
+          "cuisine",
+          "voyage"
+        ],
+        "satisfaction": 6.8
+      },
+      {
+        "id": "C0128",
+        "age": 29,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 16
+        },
+        "achats": [
+          101.7,
+          26.92,
+          30.18,
+          49.44,
+          2.98
+        ],
+        "centres_interet": [
+          "cuisine",
+          "voyage"
+        ],
+        "satisfaction": 8.0
+      },
+      {
+        "id": "C0142",
+        "age": 33,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 31
+        },
+        "achats": [
+          2.8,
+          13.98,
+          67.6,
+          9.15,
+          19.61
+        ],
+        "centres_interet": [],
+        "satisfaction": 7.7
+      },
+      {
+        "id": "C0193",
+        "age": 19,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": null
+        },
+        "achats": [
+          72.05,
+          68.88,
+          92.74
+        ],
+        "centres_interet": [
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 9.6
+      },
+      {
+        "id": "C0056",
+        "age": 45,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 51
+        },
+        "achats": [
+          52.02,
+          32.34
+        ],
+        "centres_interet": [],
+        "satisfaction": 4.5
+      },
+      {
+        "id": "C0010",
+        "age": 69,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 44
+        },
+        "achats": [
+          88.13,
+          40.04,
+          24.55,
+          96.83
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": 8.4
+      },
+      {
+        "id": "C0069",
+        "age": 64,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 38
+        },
+        "achats": [
+          33.33,
+          37.55,
+          40.99,
+          17.6,
+          67.02
+        ],
+        "centres_interet": [
+          "lecture",
+          "musique"
+        ],
+        "satisfaction": 8.3
+      },
+      {
+        "id": "C0080",
+        "age": 56,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 32
+        },
+        "achats": [],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 2.7
+      },
+      {
+        "id": "C0051",
+        "age": 68,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 14
+        },
+        "achats": [
+          50.64,
+          44.06,
+          78.77,
+          29.04,
+          163.72
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 8.1
+      },
+      {
+        "id": "C0165",
+        "age": 39,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 18
+        },
+        "achats": [],
+        "centres_interet": [
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 3.1
+      },
+      {
+        "id": "C0153",
+        "age": 63,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 22
+        },
+        "achats": [
+          10.91,
+          38.48,
+          23.25
+        ],
+        "centres_interet": [
+          "cuisine",
+          "voyage"
+        ],
+        "satisfaction": 6.7
+      },
+      {
+        "id": "C0115",
+        "age": 41,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 31
+        },
+        "achats": [
+          111.21
+        ],
+        "centres_interet": [
+          "cuisine",
+          "sport"
+        ],
+        "satisfaction": 3.6
+      },
+      {
+        "id": "C0095",
+        "age": 36,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 8
+        },
+        "achats": [
+          77.42,
+          39.13,
+          20.2,
+          34.18
+        ],
+        "centres_interet": [
+          "cuisine",
+          "musique"
+        ],
+        "satisfaction": null
+      },
+      {
+        "id": "C0013",
+        "age": null,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 54
+        },
+        "achats": [
+          51.81,
+          28.99,
+          65.49,
+          36.97,
+          92.34
+        ],
+        "centres_interet": [],
+        "satisfaction": 9.2
+      },
+      {
+        "id": "C0121",
+        "age": 64,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 19
+        },
+        "achats": [
+          30.92,
+          62.53,
+          7.15
+        ],
+        "centres_interet": [],
+        "satisfaction": 8.5
+      },
+      {
+        "id": "C0048",
+        "age": 35,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 42
+        },
+        "achats": [
+          61.77,
+          124.19,
+          52.59,
+          72.58
+        ],
+        "centres_interet": [
+          "cuisine",
+          "musique"
+        ],
+        "satisfaction": 5.9
+      },
+      {
+        "id": "C0001",
+        "age": 56,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 29
+        },
+        "achats": [
+          33.43,
+          28.65,
+          43.64,
+          27.71,
+          59.56
+        ],
+        "centres_interet": [
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 7.2
+      },
+      {
+        "id": "C0110",
+        "age": 64,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 43
+        },
+        "achats": [
+          195.72,
+          80.81,
+          82.13,
+          14.3
+        ],
+        "centres_interet": [
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 7.1
+      },
+      {
+        "id": "C0085",
+        "age": 32,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 44
+        },
+        "achats": [
+          51.06,
+          90.18,
+          41.66,
+          46.09
+        ],
+        "centres_interet": [
+          "sport",
+          "voyage"
+        ],
+        "satisfaction": 5.2
+      },
+      {
+        "id": "C0168",
+        "age": 32,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 45
+        },
+        "achats": [
+          18.54
+        ],
+        "centres_interet": [
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 6.1
+      },
+      {
+        "id": "C0067",
+        "age": 40,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 26
+        },
+        "achats": [
+          27.49,
+          53.11,
+          27.79,
+          33.28,
+          45.3
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 6.5
+      },
+      {
+        "id": "C0071",
+        "age": 20,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 59
+        },
+        "achats": [
+          77.99,
+          46.63
+        ],
+        "centres_interet": [],
+        "satisfaction": 6.2
+      },
+      {
+        "id": "C0120",
+        "age": 21,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 12
+        },
+        "achats": [
+          124.0,
+          71.56,
+          23.56,
+          19.08
+        ],
+        "centres_interet": [
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 6.9
+      },
+      {
+        "id": "C0039",
+        "age": 54,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 23
+        },
+        "achats": [
+          39.01,
+          14.94
+        ],
+        "centres_interet": [
+          "lecture"
+        ],
+        "satisfaction": 5.9
+      },
+      {
+        "id": "C0081",
+        "age": 64,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 48
+        },
+        "achats": [
+          11.22,
+          32.18,
+          62.85
+        ],
+        "centres_interet": [
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 7.5
+      },
+      {
+        "id": "C0100",
+        "age": 58,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 20
+        },
+        "achats": [],
+        "centres_interet": [
+          "cuisine",
+          "sport"
+        ],
+        "satisfaction": 4.1
+      },
+      {
+        "id": "C0018",
+        "age": 39,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 15
+        },
+        "achats": [],
+        "centres_interet": [
+          "lecture",
+          "musique"
+        ],
+        "satisfaction": 5.5
+      },
+      {
+        "id": "C0182",
+        "age": 54,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 31
+        },
+        "achats": [
+          101.28,
+          25.75,
+          22.16,
+          35.02
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 5.2
+      },
+      {
+        "id": "C0098",
+        "age": 34,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 15
+        },
+        "achats": [
+          48.41
+        ],
+        "centres_interet": [],
+        "satisfaction": 6.7
+      },
+      {
+        "id": "C0192",
+        "age": 43,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 43
+        },
+        "achats": [
+          104.24
+        ],
+        "centres_interet": [
+          "sport",
+          "voyage"
+        ],
+        "satisfaction": 5.1
+      },
+      {
+        "id": "C0044",
+        "age": null,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 46
+        },
+        "achats": [
+          91.96,
+          49.68
+        ],
+        "centres_interet": [
+          "musique"
+        ],
+        "satisfaction": 7.9
+      },
+      {
+        "id": "C0004",
+        "age": 31,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 23
+        },
+        "achats": [
+          45.64,
+          145.32,
+          13.71
+        ],
+        "centres_interet": [
+          "lecture",
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 6.0
+      },
+      {
+        "id": "C0174",
+        "age": 74,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": null
+        },
+        "achats": [
+          135.47,
+          32.36,
+          10.65,
+          69.76
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": 7.6
+      },
+      {
+        "id": "C0111",
+        "age": 52,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 24
+        },
+        "achats": [
+          114.67,
+          13.66,
+          3.34,
+          44.7,
+          36.58
+        ],
+        "centres_interet": [
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 9.9
+      },
+      {
+        "id": "C0139",
+        "age": 34,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 49
+        },
+        "achats": [
+          131.03
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 6.1
+      },
+      {
+        "id": "C0185",
+        "age": 69,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": null
+        },
+        "achats": [
+          87.56,
+          30.06,
+          55.68,
+          36.38
+        ],
+        "centres_interet": [
+          "cuisine",
+          "musique"
+        ],
+        "satisfaction": 6.6
+      },
+      {
+        "id": "C0050",
+        "age": 41,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 42
+        },
+        "achats": [
+          59.73,
+          28.13
+        ],
+        "centres_interet": [],
+        "satisfaction": 7.2
+      },
+      {
+        "id": "C0184",
+        "age": 43,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 45
+        },
+        "achats": [
+          44.04
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 7.3
+      },
+      {
+        "id": "C0087",
+        "age": null,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 29
+        },
+        "achats": [
+          13.66
+        ],
+        "centres_interet": [],
+        "satisfaction": 3.3
+      },
+      {
+        "id": "C0161",
+        "age": 24,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 39
+        },
+        "achats": [
+          96.28,
+          35.85,
+          56.87
+        ],
+        "centres_interet": [
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 7.7
+      },
+      {
+        "id": "C0200",
+        "age": 46,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 7
+        },
+        "achats": [
+          27.53,
+          44.03,
+          28.16,
+          64.25,
+          49.48
+        ],
+        "centres_interet": [
+          "musique"
+        ],
+        "satisfaction": 9.3
+      },
+      {
+        "id": "C0082",
+        "age": 32,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 59
+        },
+        "achats": [
+          4.84,
+          77.08,
+          20.97,
+          11.11
+        ],
+        "centres_interet": [
+          "lecture",
+          "musique"
+        ],
+        "satisfaction": 10.0
+      },
+      {
+        "id": "C0146",
+        "age": 49,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 50
+        },
+        "achats": [
+          84.67
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": 4.2
+      },
+      {
+        "id": "C0041",
+        "age": 39,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 13
+        },
+        "achats": [
+          17.95,
+          26.35
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 7.4
+      },
+      {
+        "id": "C0083",
+        "age": 69,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": null
+        },
+        "achats": [
+          77.24,
+          30.73
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 5.6
+      },
+      {
+        "id": "C0074",
+        "age": 70,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 39
+        },
+        "achats": [
+          48.96
+        ],
+        "centres_interet": [
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 6.2
+      },
+      {
+        "id": "C0140",
+        "age": 49,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 29
+        },
+        "achats": [
+          15.25,
+          21.73
+        ],
+        "centres_interet": [
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 4.9
+      },
+      {
+        "id": "C0043",
+        "age": 27,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 28
+        },
+        "achats": [
+          49.74,
+          57.03,
+          29.04,
+          7.72,
+          50.01
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": 8.0
+      },
+      {
+        "id": "C0171",
+        "age": 70,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 10
+        },
+        "achats": [
+          91.36
+        ],
+        "centres_interet": [],
+        "satisfaction": 4.4
+      },
+      {
+        "id": "C0077",
+        "age": 29,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 31
+        },
+        "achats": [],
+        "centres_interet": [],
+        "satisfaction": 6.5
+      },
+      {
+        "id": "C0109",
+        "age": 62,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 36
+        },
+        "achats": [
+          65.15
+        ],
+        "centres_interet": [
+          "musique",
+          "sport"
+        ],
+        "satisfaction": 5.1
+      },
+      {
+        "id": "C0104",
+        "age": 38,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 7
+        },
+        "achats": [],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 6.9
+      },
+      {
+        "id": "C0163",
+        "age": 51,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 56
+        },
+        "achats": [
+          55.42
+        ],
+        "centres_interet": [
+          "cuisine",
+          "musique",
+          "sport"
+        ],
+        "satisfaction": 4.0
+      },
+      {
+        "id": "C0068",
+        "age": 56,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 33
+        },
+        "achats": [],
+        "centres_interet": [],
+        "satisfaction": 6.5
+      },
+      {
+        "id": "C0167",
+        "age": 48,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 48
+        },
+        "achats": [
+          152.52,
+          3.31,
+          37.33,
+          31.66
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 8.5
+      },
+      {
+        "id": "C0159",
+        "age": 40,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 47
+        },
+        "achats": [
+          36.55,
+          72.61,
+          27.54
+        ],
+        "centres_interet": [
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 7.2
+      },
+      {
+        "id": "C0066",
+        "age": 46,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 54
+        },
+        "achats": [],
+        "centres_interet": [],
+        "satisfaction": null
+      },
+      {
+        "id": "C0180",
+        "age": 64,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 19
+        },
+        "achats": [
+          108.32,
+          66.37,
+          27.11,
+          51.48
+        ],
+        "centres_interet": [],
+        "satisfaction": 4.5
+      },
+      {
+        "id": "C0040",
+        "age": 40,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 23
+        },
+        "achats": [],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 3.6
+      },
+      {
+        "id": "C0090",
+        "age": 34,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 50
+        },
+        "achats": [
+          99.09,
+          54.19
+        ],
+        "centres_interet": [
+          "lecture"
+        ],
+        "satisfaction": 7.0
+      },
+      {
+        "id": "C0112",
+        "age": 40,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 46
+        },
+        "achats": [
+          33.3,
+          45.57
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 6.8
+      },
+      {
+        "id": "C0102",
+        "age": 21,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 7
+        },
+        "achats": [
+          47.58,
+          40.62,
+          7.34,
+          18.71
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 6.9
+      },
+      {
+        "id": "C0103",
+        "age": 53,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 7
+        },
+        "achats": [],
+        "centres_interet": [
+          "musique"
+        ],
+        "satisfaction": 3.1
+      },
+      {
+        "id": "C0027",
+        "age": 32,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 51
+        },
+        "achats": [
+          141.77,
+          25.31,
+          23.92,
+          109.96,
+          18.06
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 8.4
+      },
+      {
+        "id": "C0047",
+        "age": 26,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 48
+        },
+        "achats": [],
+        "centres_interet": [
+          "cuisine",
+          "lecture",
+          "musique"
+        ],
+        "satisfaction": 3.8
+      },
+      {
+        "id": "C0190",
+        "age": 61,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 57
+        },
+        "achats": [
+          16.0,
+          56.75,
+          18.01,
+          20.39
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 6.0
+      },
+      {
+        "id": "C0148",
+        "age": 53,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 55
+        },
+        "achats": [
+          147.69,
+          12.54
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 4.5
+      },
+      {
+        "id": "C0131",
+        "age": 47,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 42
+        },
+        "achats": [
+          51.25,
+          10.28,
+          39.48,
+          3.65,
+          30.38
+        ],
+        "centres_interet": [
+          "cuisine",
+          "sport"
+        ],
+        "satisfaction": 5.9
+      },
+      {
+        "id": "C0162",
+        "age": 46,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 41
+        },
+        "achats": [],
+        "centres_interet": [
+          "lecture"
+        ],
+        "satisfaction": 4.2
+      },
+      {
+        "id": "C0195",
+        "age": 31,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 27
+        },
+        "achats": [],
+        "centres_interet": [],
+        "satisfaction": 5.1
+      },
+      {
+        "id": "C0091",
+        "age": 56,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 38
+        },
+        "achats": [
+          19.79,
+          36.59
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 7.9
+      },
+      {
+        "id": "C0116",
+        "age": 47,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 32
+        },
+        "achats": [
+          23.31,
+          49.28
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": 6.1
+      },
+      {
+        "id": "C0019",
+        "age": 65,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 23
+        },
+        "achats": [
+          3.36,
+          4.95,
+          23.22
+        ],
+        "centres_interet": [
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 8.4
+      },
+      {
+        "id": "C0099",
+        "age": 69,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 22
+        },
+        "achats": [
+          22.8,
+          27.83,
+          47.7,
+          24.37,
+          38.72
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 5.1
+      },
+      {
+        "id": "C0017",
+        "age": 68,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 10
+        },
+        "achats": [],
+        "centres_interet": [],
+        "satisfaction": 5.1
+      },
+      {
+        "id": "C0189",
+        "age": 43,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 38
+        },
+        "achats": [],
+        "centres_interet": [
+          "lecture",
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 4.1
+      },
+      {
+        "id": "C0137",
+        "age": 46,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 5
+        },
+        "achats": [
+          23.74,
+          6.0
+        ],
+        "centres_interet": [
+          "cuisine",
+          "musique",
+          "sport"
+        ],
+        "satisfaction": 7.1
+      },
+      {
+        "id": "C0031",
+        "age": 43,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 27
+        },
+        "achats": [
+          55.65,
+          84.49,
+          13.49,
+          73.44
+        ],
+        "centres_interet": [
+          "sport",
+          "voyage"
+        ],
+        "satisfaction": 5.4
+      },
+      {
+        "id": "C0145",
+        "age": 69,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 16
+        },
+        "achats": [],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 4.3
+      },
+      {
+        "id": "C0158",
+        "age": 54,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 24
+        },
+        "achats": [
+          46.73
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 5.6
+      },
+      {
+        "id": "C0196",
+        "age": 63,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 26
+        },
+        "achats": [
+          39.42,
+          5.6,
+          26.19,
+          25.46,
+          39.81
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": 5.8
+      },
+      {
+        "id": "C0164",
+        "age": 67,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 6
+        },
+        "achats": [
+          134.83,
+          33.97,
+          31.53,
+          108.25,
+          41.84
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": 6.3
+      },
+      {
+        "id": "C0032",
+        "age": 59,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": null
+        },
+        "achats": [
+          36.26,
+          24.07,
+          7.65,
+          82.16
+        ],
+        "centres_interet": [
+          "musique",
+          "sport",
+          "voyage"
+        ],
+        "satisfaction": 6.3
+      },
+      {
+        "id": "C0086",
+        "age": 19,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 27
+        },
+        "achats": [
+          52.19,
+          72.43
+        ],
+        "centres_interet": [],
+        "satisfaction": 7.7
+      },
+      {
+        "id": "C0037",
+        "age": 39,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 16
+        },
+        "achats": [
+          43.29,
+          16.33
+        ],
+        "centres_interet": [
+          "musique"
+        ],
+        "satisfaction": 6.6
+      },
+      {
+        "id": "C0053",
+        "age": 50,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 45
+        },
+        "achats": [
+          22.07,
+          34.91,
+          8.47,
+          30.62
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 7.6
+      },
+      {
+        "id": "C0070",
+        "age": 38,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 48
+        },
+        "achats": [
+          45.05,
+          11.95,
+          40.11
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 5.6
+      },
+      {
+        "id": "C0076",
+        "age": 72,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 58
+        },
+        "achats": [
+          34.71,
+          54.94
+        ],
+        "centres_interet": [],
+        "satisfaction": 3.6
+      },
+      {
+        "id": "C0183",
+        "age": 67,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 2
+        },
+        "achats": [
+          49.6,
+          5.54,
+          89.86,
+          30.32
+        ],
+        "centres_interet": [
+          "cuisine",
+          "sport"
+        ],
+        "satisfaction": 5.2
+      },
+      {
+        "id": "C0151",
+        "age": 60,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 38
+        },
+        "achats": [
+          36.9,
+          53.68,
+          27.46,
+          25.94
+        ],
+        "centres_interet": [],
+        "satisfaction": 4.9
+      },
+      {
+        "id": "C0197",
+        "age": 48,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 16
+        },
+        "achats": [
+          43.03
+        ],
+        "centres_interet": [
+          "lecture"
+        ],
+        "satisfaction": 7.7
+      },
+      {
+        "id": "C0075",
+        "age": 37,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 36
+        },
+        "achats": [
+          17.57,
+          72.71,
+          39.42
+        ],
+        "centres_interet": [],
+        "satisfaction": 7.2
+      },
+      {
+        "id": "C0122",
+        "age": 45,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 20
+        },
+        "achats": [
+          47.3,
+          35.48,
+          45.59
+        ],
+        "centres_interet": [],
+        "satisfaction": 7.8
+      },
+      {
+        "id": "C0144",
+        "age": 52,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 1
+        },
+        "achats": [
+          93.97,
+          24.51,
+          42.13
+        ],
+        "centres_interet": [
+          "lecture",
+          "musique",
+          "sport"
+        ],
+        "satisfaction": 6.8
+      },
+      {
+        "id": "C0130",
+        "age": 18,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 58
+        },
+        "achats": [
+          20.05,
+          90.21,
+          48.18,
+          20.07,
+          158.77
+        ],
+        "centres_interet": [
+          "cuisine",
+          "sport"
+        ],
+        "satisfaction": 8.6
+      },
+      {
+        "id": "C0057",
+        "age": 41,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 13
+        },
+        "achats": [
+          68.85,
+          107.73,
+          39.48
+        ],
+        "centres_interet": [
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 6.7
+      },
+      {
+        "id": "C0079",
+        "age": 44,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 17
+        },
+        "achats": [
+          43.67,
+          33.1
+        ],
+        "centres_interet": [],
+        "satisfaction": 7.1
+      },
+      {
+        "id": "C0148",
+        "age": 53,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 55
+        },
+        "achats": [
+          147.69,
+          12.54
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 4.5
+      },
+      {
+        "id": "C0188",
+        "age": 38,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 52
+        },
+        "achats": [
+          43.6,
+          70.97,
+          47.5
+        ],
+        "centres_interet": [],
+        "satisfaction": 6.7
+      },
+      {
+        "id": "C0016",
+        "age": 63,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 54
+        },
+        "achats": [],
+        "centres_interet": [
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 5.3
+      },
+      {
+        "id": "C0088",
+        "age": 40,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 12
+        },
+        "achats": [
+          37.69,
+          71.28,
+          101.65
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 6.0
+      },
+      {
+        "id": "C0093",
+        "age": 69,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 53
+        },
+        "achats": [
+          20.65,
+          41.51
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 5.3
+      },
+      {
+        "id": "C0063",
+        "age": 26,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 42
+        },
+        "achats": [
+          72.45
+        ],
+        "centres_interet": [],
+        "satisfaction": 6.9
+      },
+      {
+        "id": "C0034",
+        "age": 54,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 24
+        },
+        "achats": [
+          63.66,
+          64.32
+        ],
+        "centres_interet": [],
+        "satisfaction": 5.1
+      },
+      {
+        "id": "C0123",
+        "age": 33,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 22
+        },
+        "achats": [],
+        "centres_interet": [],
+        "satisfaction": 6.7
+      },
+      {
+        "id": "C0029",
+        "age": 59,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 51
+        },
+        "achats": [
+          7.26,
+          23.38,
+          165.27
+        ],
+        "centres_interet": [
+          "cuisine",
+          "musique"
+        ],
+        "satisfaction": 4.4
+      },
+      {
+        "id": "C0038",
+        "age": 64,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 29
+        },
+        "achats": [
+          104.62,
+          61.08,
+          85.07,
+          33.12
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 5.7
+      },
+      {
+        "id": "C0073",
+        "age": null,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 46
+        },
+        "achats": [],
+        "centres_interet": [
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 5.5
+      },
+      {
+        "id": "C0119",
+        "age": 63,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 40
+        },
+        "achats": [
+          70.57,
+          35.61,
+          120.47
+        ],
+        "centres_interet": [
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 6.4
+      },
+      {
+        "id": "C0033",
+        "age": 22,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 36
+        },
+        "achats": [
+          16.53,
+          40.13,
+          9.23,
+          24.01
+        ],
+        "centres_interet": [],
+        "satisfaction": 9.2
+      },
+      {
+        "id": "C0196",
+        "age": 63,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 26
+        },
+        "achats": [
+          39.42,
+          5.6,
+          26.19,
+          25.46,
+          39.81
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": 5.8
+      },
+      {
+        "id": "C0025",
+        "age": 37,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 45
+        },
+        "achats": [
+          77.23,
+          63.2,
+          32.34,
+          48.16
+        ],
+        "centres_interet": [],
+        "satisfaction": 5.1
+      },
+      {
+        "id": "C0198",
+        "age": 69,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 1
+        },
+        "achats": [
+          45.25,
+          35.59,
+          152.85,
+          46.63,
+          61.9
+        ],
+        "centres_interet": [
+          "lecture"
+        ],
+        "satisfaction": 8.4
+      },
+      {
+        "id": "C0071",
+        "age": 20,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 59
+        },
+        "achats": [
+          77.99,
+          46.63
+        ],
+        "centres_interet": [],
+        "satisfaction": 6.2
+      },
+      {
+        "id": "C0097",
+        "age": 41,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 29
+        },
+        "achats": [
+          31.09,
+          107.83
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 5.2
+      },
+      {
+        "id": "C0064",
+        "age": 52,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 59
+        },
+        "achats": [],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": 4.8
+      },
+      {
+        "id": "C0125",
+        "age": 39,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 20
+        },
+        "achats": [
+          14.28,
+          70.72
+        ],
+        "centres_interet": [],
+        "satisfaction": 6.1
+      },
+      {
+        "id": "C0126",
+        "age": 29,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 47
+        },
+        "achats": [],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 7.1
+      },
+      {
+        "id": "C0020",
+        "age": 46,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 44
+        },
+        "achats": [],
+        "centres_interet": [
+          "cuisine",
+          "lecture",
+          "musique"
+        ],
+        "satisfaction": 4.1
+      },
+      {
+        "id": "C0092",
+        "age": 47,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 54
+        },
+        "achats": [
+          30.76,
+          60.13
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 7.1
+      },
+      {
+        "id": "C0191",
+        "age": 32,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 30
+        },
+        "achats": [
+          43.14,
+          15.51,
+          53.82,
+          21.44
+        ],
+        "centres_interet": [],
+        "satisfaction": 10.0
+      },
+      {
+        "id": "C0173",
+        "age": 19,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 29
+        },
+        "achats": [
+          5.77,
+          23.19,
+          9.92,
+          51.07,
+          22.71
+        ],
+        "centres_interet": [
+          "lecture"
+        ],
+        "satisfaction": 6.9
+      },
+      {
+        "id": "C0157",
+        "age": 64,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 37
+        },
+        "achats": [],
+        "centres_interet": [
+          "cuisine",
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 4.3
+      },
+      {
+        "id": "C0059",
+        "age": 70,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 37
+        },
+        "achats": [
+          8.71,
+          32.9
+        ],
+        "centres_interet": [
+          "musique",
+          "sport"
+        ],
+        "satisfaction": 6.0
+      },
+      {
+        "id": "C0186",
+        "age": 55,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 55
+        },
+        "achats": [
+          77.93
+        ],
+        "centres_interet": [
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 6.6
+      },
+      {
+        "id": "C0179",
+        "age": 34,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 59
+        },
+        "achats": [
+          16.11
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 4.4
+      },
+      {
+        "id": "C0117",
+        "age": 36,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 52
+        },
+        "achats": [
+          61.25
+        ],
+        "centres_interet": [],
+        "satisfaction": 3.8
+      },
+      {
+        "id": "C0147",
+        "age": 58,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 11
+        },
+        "achats": [
+          69.33,
+          55.87,
+          49.39
+        ],
+        "centres_interet": [
+          "lecture"
+        ],
+        "satisfaction": 5.8
+      },
+      {
+        "id": "C0135",
+        "age": 21,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 13
+        },
+        "achats": [
+          53.61,
+          53.73,
+          46.16,
+          96.16
+        ],
+        "centres_interet": [
+          "musique",
+          "sport"
+        ],
+        "satisfaction": 8.5
+      },
+      {
+        "id": "C0030",
+        "age": 66,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 41
+        },
+        "achats": [
+          87.4,
+          60.58,
+          30.34,
+          12.22
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 5.9
+      },
+      {
+        "id": "C0138",
+        "age": 59,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 20
+        },
+        "achats": [
+          16.61,
+          125.82,
+          7.1,
+          88.65,
+          91.25
+        ],
+        "centres_interet": [
+          "cuisine",
+          "voyage"
+        ],
+        "satisfaction": null
+      },
+      {
+        "id": "C0152",
+        "age": 60,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 9
+        },
+        "achats": [
+          38.93,
+          52.34,
+          41.06,
+          19.19
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 4.6
+      },
+      {
+        "id": "C0023",
+        "age": 25,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 13
+        },
+        "achats": [
+          115.6,
+          78.82,
+          45.32,
+          34.05
+        ],
+        "centres_interet": [
+          "lecture"
+        ],
+        "satisfaction": null
+      },
+      {
+        "id": "C0008",
+        "age": 38,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 31
+        },
+        "achats": [
+          35.37,
+          60.8,
+          39.16,
+          16.06,
+          19.66
+        ],
+        "centres_interet": [
+          "cuisine",
+          "sport",
+          "voyage"
+        ],
+        "satisfaction": 8.8
+      },
+      {
+        "id": "C0176",
+        "age": 50,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 41
+        },
+        "achats": [
+          50.31,
+          33.36,
+          23.11,
+          5.46
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 5.9
+      },
+      {
+        "id": "C0098",
+        "age": 34,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 15
+        },
+        "achats": [
+          48.41
+        ],
+        "centres_interet": [],
+        "satisfaction": 6.7
+      },
+      {
+        "id": "C0101",
+        "age": 63,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 8
+        },
+        "achats": [
+          112.29,
+          9.76,
+          10.36
+        ],
+        "centres_interet": [
+          "lecture",
+          "musique"
+        ],
+        "satisfaction": 5.5
+      },
+      {
+        "id": "C0072",
+        "age": 41,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 50
+        },
+        "achats": [
+          11.02,
+          24.25,
+          97.0,
+          12.21
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 6.5
+      },
+      {
+        "id": "C0105",
+        "age": 24,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 21
+        },
+        "achats": [],
+        "centres_interet": [
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 6.7
+      },
+      {
+        "id": "C0199",
+        "age": 42,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 3
+        },
+        "achats": [
+          92.05,
+          172.76,
+          35.89,
+          61.05
+        ],
+        "centres_interet": [
+          "cuisine",
+          "musique",
+          "sport"
+        ],
+        "satisfaction": 8.7
+      },
+      {
+        "id": "C0150",
+        "age": 64,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 15
+        },
+        "achats": [],
+        "centres_interet": [
+          "lecture",
+          "musique"
+        ],
+        "satisfaction": 5.7
+      },
+      {
+        "id": "C0054",
+        "age": 57,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": null
+        },
+        "achats": [
+          67.31,
+          139.73,
+          62.73
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 4.6
+      },
+      {
+        "id": "C0036",
+        "age": 32,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 55
+        },
+        "achats": [
+          20.66,
+          63.47,
+          57.25
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 6.7
+      },
+      {
+        "id": "C0021",
+        "age": 28,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 26
+        },
+        "achats": [],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 6.7
+      },
+      {
+        "id": "C0009",
+        "age": 69,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 6
+        },
+        "achats": [
+          75.4,
+          71.17
+        ],
+        "centres_interet": [
+          "lecture",
+          "musique",
+          "sport"
+        ],
+        "satisfaction": 5.0
+      },
+      {
+        "id": "C0094",
+        "age": 43,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 50
+        },
+        "achats": [
+          27.61,
+          92.19,
+          104.54,
+          36.3
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture",
+          "musique"
+        ],
+        "satisfaction": 7.0
+      },
+      {
+        "id": "C0084",
+        "age": 38,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 18
+        },
+        "achats": [
+          14.46,
+          91.32,
+          17.85
+        ],
+        "centres_interet": [
+          "musique"
+        ],
+        "satisfaction": 5.4
+      },
+      {
+        "id": "C0177",
+        "age": 52,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 49
+        },
+        "achats": [
+          4.47,
+          166.94,
+          83.69,
+          37.96,
+          25.44
+        ],
+        "centres_interet": [
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 5.3
+      },
+      {
+        "id": "C0035",
+        "age": 39,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 50
+        },
+        "achats": [
+          66.43,
+          6.33
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 7.5
+      },
+      {
+        "id": "C0058",
+        "age": 25,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 26
+        },
+        "achats": [
+          68.95,
+          35.33,
+          51.0,
+          114.64,
+          44.39
+        ],
+        "centres_interet": [],
+        "satisfaction": null
+      },
+      {
+        "id": "C0108",
+        "age": 63,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 14
+        },
+        "achats": [],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 6.4
+      },
+      {
+        "id": "C0076",
+        "age": 72,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 58
+        },
+        "achats": [
+          34.71,
+          54.94
+        ],
+        "centres_interet": [],
+        "satisfaction": 3.6
+      },
+      {
+        "id": "C0089",
+        "age": 72,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 20
+        },
+        "achats": [
+          22.25,
+          40.39,
+          66.26
+        ],
+        "centres_interet": [],
+        "satisfaction": 4.2
+      },
+      {
+        "id": "C0187",
+        "age": 52,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 6
+        },
+        "achats": [
+          81.36
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 6.0
+      },
+      {
+        "id": "C0014",
+        "age": 19,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 19
+        },
+        "achats": [
+          72.32,
+          79.04
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 6.6
+      },
+      {
+        "id": "C0062",
+        "age": 35,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 56
+        },
+        "achats": [
+          44.71
+        ],
+        "centres_interet": [
+          "musique"
+        ],
+        "satisfaction": 7.5
+      },
+      {
+        "id": "C0155",
+        "age": 50,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 30
+        },
+        "achats": [
+          106.28
+        ],
+        "centres_interet": [
+          "cuisine",
+          "voyage"
+        ],
+        "satisfaction": 3.5
+      },
+      {
+        "id": "C0042",
+        "age": 43,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 38
+        },
+        "achats": [
+          46.73
+        ],
+        "centres_interet": [],
+        "satisfaction": 5.4
+      },
+      {
+        "id": "C0114",
+        "age": 57,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 15
+        },
+        "achats": [
+          58.07
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 6.0
+      },
+      {
+        "id": "C0113",
+        "age": 37,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 25
+        },
+        "achats": [
+          22.56,
+          119.48,
+          31.78,
+          51.78,
+          64.5
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": null
+      },
+      {
+        "id": "C0189",
+        "age": 43,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 38
+        },
+        "achats": [],
+        "centres_interet": [
+          "lecture",
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 4.1
+      },
+      {
+        "id": "C0049",
+        "age": 39,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 43
+        },
+        "achats": [
+          17.61,
+          35.59
+        ],
+        "centres_interet": [
+          "lecture"
+        ],
+        "satisfaction": 5.9
+      },
+      {
+        "id": "C0007",
+        "age": 44,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 33
+        },
+        "achats": [
+          85.68,
+          63.47,
+          53.89,
+          4.45
+        ],
+        "centres_interet": [
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 6.2
+      },
+      {
+        "id": "C0006",
+        "age": 66,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 59
+        },
+        "achats": [
+          68.11,
+          30.87,
+          112.72,
+          32.61,
+          37.89
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 4.8
+      },
+      {
+        "id": "C0096",
+        "age": 28,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 18
+        },
+        "achats": [
+          9.34,
+          97.02,
+          23.44,
+          51.54,
+          92.65
+        ],
+        "centres_interet": [
+          "sport",
+          "voyage"
+        ],
+        "satisfaction": 7.4
+      },
+      {
+        "id": "C0045",
+        "age": 55,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Premium",
+          "prix_mensuel": 34.9,
+          "anciennete_mois": 41
+        },
+        "achats": [
+          30.81,
+          127.37,
+          38.42,
+          12.78
+        ],
+        "centres_interet": [],
+        "satisfaction": 8.2
+      },
+      {
+        "id": "C0134",
+        "age": 52,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 42
+        },
+        "achats": [
+          14.38,
+          16.9,
+          63.76
+        ],
+        "centres_interet": [
+          "voyage"
+        ],
+        "satisfaction": 4.4
+      },
+      {
+        "id": "C0009",
+        "age": 69,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 6
+        },
+        "achats": [
+          75.4,
+          71.17
+        ],
+        "centres_interet": [
+          "lecture",
+          "musique",
+          "sport"
+        ],
+        "satisfaction": 5.0
+      },
+      {
+        "id": "C0026",
+        "age": 26,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 27
+        },
+        "achats": [],
+        "centres_interet": [
+          "cuisine",
+          "sport"
+        ],
+        "satisfaction": 4.7
+      },
+      {
+        "id": "C0160",
+        "age": 19,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 5
+        },
+        "achats": [],
+        "centres_interet": [
+          "lecture",
+          "musique"
+        ],
+        "satisfaction": 6.9
+      },
+      {
+        "id": "C0156",
+        "age": 52,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 28
+        },
+        "achats": [
+          23.28
+        ],
+        "centres_interet": [
+          "lecture",
+          "musique",
+          "sport"
+        ],
+        "satisfaction": 4.9
+      },
+      {
+        "id": "C0046",
+        "age": 25,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": null
+        },
+        "achats": [
+          63.51,
+          55.84,
+          54.48
+        ],
+        "centres_interet": [],
+        "satisfaction": 5.6
+      },
+      {
+        "id": "C0133",
+        "age": 28,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 56
+        },
+        "achats": [
+          7.04,
+          29.79
+        ],
+        "centres_interet": [],
+        "satisfaction": 6.0
+      },
+      {
+        "id": "C0107",
+        "age": 30,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": null
+        },
+        "achats": [
+          145.82
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 5.5
+      },
+      {
+        "id": "C0124",
+        "age": 36,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 43
+        },
+        "achats": [
+          45.63,
+          53.35,
+          39.51
+        ],
+        "centres_interet": [
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 7.5
+      },
+      {
+        "id": "C0012",
+        "age": 27,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 40
+        },
+        "achats": [
+          35.29,
+          6.76,
+          40.91
+        ],
+        "centres_interet": [
+          "cuisine"
+        ],
+        "satisfaction": 6.3
+      },
+      {
+        "id": "C0002",
+        "age": 37,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 58
+        },
+        "achats": [
+          6.01,
+          12.69,
+          46.93,
+          40.12,
+          9.22
+        ],
+        "centres_interet": [
+          "cuisine",
+          "lecture"
+        ],
+        "satisfaction": null
+      },
+      {
+        "id": "C0014",
+        "age": 19,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 19
+        },
+        "achats": [
+          72.32,
+          79.04
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 6.6
+      },
+      {
+        "id": "C0129",
+        "age": 47,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 31
+        },
+        "achats": [
+          21.89
+        ],
+        "centres_interet": [
+          "sport",
+          "voyage"
+        ],
+        "satisfaction": 7.0
+      },
+      {
+        "id": "C0175",
+        "age": 51,
+        "adresse": {
+          "ville": "Annaba",
+          "code_postal": "23000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 14
+        },
+        "achats": [],
+        "centres_interet": [
+          "lecture",
+          "voyage"
+        ],
+        "satisfaction": 3.2
+      },
+      {
+        "id": "C0055",
+        "age": 70,
+        "adresse": {
+          "ville": "Alger",
+          "code_postal": "16000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 5
+        },
+        "achats": [
+          31.89,
+          31.59,
+          94.58,
+          88.81,
+          42.4
+        ],
+        "centres_interet": [
+          "sport"
+        ],
+        "satisfaction": 6.1
+      },
+      {
+        "id": "C0061",
+        "age": 21,
+        "adresse": {
+          "ville": "Constantine",
+          "code_postal": "25000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Essentiel",
+          "prix_mensuel": 9.9,
+          "anciennete_mois": 45
+        },
+        "achats": [
+          95.65,
+          55.64,
+          10.12,
+          33.85
+        ],
+        "centres_interet": [
+          "lecture",
+          "sport"
+        ],
+        "satisfaction": 5.1
+      },
+      {
+        "id": "C0194",
+        "age": 29,
+        "adresse": {
+          "ville": "Oran",
+          "code_postal": "31000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 9
+        },
+        "achats": [
+          3.97,
+          4.52,
+          41.81,
+          68.06
+        ],
+        "centres_interet": [
+          "musique",
+          "voyage"
+        ],
+        "satisfaction": 7.3
+      },
+      {
+        "id": "C0169",
+        "age": 55,
+        "adresse": {
+          "ville": "Blida",
+          "code_postal": "09000",
+          "pays": "Algérie"
+        },
+        "abonnement": {
+          "formule": "Confort",
+          "prix_mensuel": 19.9,
+          "anciennete_mois": 50
+        },
+        "achats": [
+          51.63,
+          26.14,
+          8.78
+        ],
+        "centres_interet": [
+          "lecture"
+        ],
+        "satisfaction": 6.4
+      }
+    ]
+  },
+  "meta": {
+    "pays": [
+      {
+        "code": "DZ",
+        "nom": "Algérie"
+      },
+      {
+        "code": "FR",
+        "nom": "France"
+      }
+    ]
+  }
+}

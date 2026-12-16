@@ -1,0 +1,24 @@
+# Thèmes de PyBI Studio. Choix dans le menu ⋮ → Settings → thème (par défaut : celui du système).
+# Sombre : fond presque noir + rose néon. Clair : fond blanc + rose normal (sans effet néon).
+[theme]
+font = "sans serif"
+
+[theme.dark]
+primaryColor = "#FF2D95"              # rose néon : boutons, curseurs, accents
+backgroundColor = "#0B0B10"           # fond principal (presque noir)
+secondaryBackgroundColor = "#17171F"  # barre latérale, champs, cartes
+textColor = "#F5F5F7"                 # texte clair, bien lisible
+
+[theme.light]
+primaryColor = "#D81B72"              # rose normal
+backgroundColor = "#FFFFFF"           # fond blanc
+secondaryBackgroundColor = "#F2F2F5"  # barre latérale, champs, cartes
+textColor = "#1A1A22"                 # texte foncé
+
+[server]
+# Taille maximale d'un fichier importé (en Mo)
+maxUploadSize = 200
+
+[browser]
+# Pas d'envoi de statistiques d'utilisation
+gatherUsageStats = false

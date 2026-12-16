@@ -1,0 +1,307 @@
+Date;Produit;Catégorie;Région;Canal;Quantité;Prix unitaire (€);Remise (%);Chiffre d'affaires (€);Devise
+04/05/2024;Tablette;Informatique;Auvergne-Rhône-Alpes;Magasin;1;410,95;0;410,95;EUR
+15/05/2024;Écran 27 pouces;Informatique;Bretagne;En ligne;2;267,76;0;535,52;EUR
+18/04/2024;Chargeur;Téléphonie;Île-de-France;Magasin;4;18,18;10;65,45;EUR
+09/05/2024;Casque audio;Audio;Bretagne;Magasin;5;125,64;15;533,97;EUR
+23/11/2024;Souris;Informatique;Occitanie;Magasin;7;24,69;0;172,83;EUR
+29/02/2024;Enceinte;Audio;Occitanie;En ligne;3;67,61;10;182,55;EUR
+20/02/2024;Ordinateur portable;Informatique;Bretagne;En ligne;8;869,44;0;6955,52;EUR
+24/06/2024;Smartphone;Téléphonie;  ÎLE-DE-FRANCE;En ligne;5;555,07;0;2775,35;EUR
+28/08/2024;Tablette;Informatique;Bretagne;Magasin;3;382,89;0;1148,67;EUR
+29/06/2024;Chargeur;Téléphonie;Grand Est;En ligne;3;18,5;15;47,18;EUR
+30/09/2024;Smartphone;Téléphonie;Bretagne;Magasin;2;592,95;0;1185,9;EUR
+10/02/2024;Tablette;Informatique;Auvergne-Rhône-Alpes;Magasin;5;411,4;10;1851,3;EUR
+09/12/2024;Smartphone;Téléphonie;Île-de-France;Magasin;1;593,9;0;593,9;EUR
+17/03/2024;Souris;Informatique;Grand Est;;7;25,36;10;159,77;EUR
+16/06/2024;Smartphone;Téléphonie;Grand Est;En ligne;8;540,39;5;4106,96;EUR
+11/07/2024;Souris;Informatique;Bretagne;En ligne;2;27,4;0;54,8;EUR
+15/04/2024;Souris;Informatique;Occitanie;Magasin;7;27,45;0;192,15;EUR
+20/04/2024;Casque audio;Audio;Bretagne;En ligne;4;111,62;0;446,48;EUR
+30/03/2024;Chargeur;Téléphonie;Occitanie;Magasin;2;17,56;10;31,61;EUR
+03/03/2024;Souris;Informatique;Occitanie;En ligne;8;24,85;0;198,8;EUR
+29/04/2024;Enceinte;Audio;Île-de-France;Magasin;1;67,93;10;61,14;EUR
+01/03/2024;Tablette;Informatique;Auvergne-Rhône-Alpes;Magasin;9;417,39;0;3756,51;EUR
+29/09/2024;Smartphone;Téléphonie;Occitanie;Magasin;3;535,52;5;1526,23;EUR
+01/05/2024;Chargeur;Téléphonie;Occitanie;Magasin;5;20,89;0;104,45;EUR
+18/08/2024;Chargeur;Téléphonie;Occitanie;En ligne;3;17,54;15;44,73;EUR
+24/12/2024;Casque audio;Audio;Auvergne-Rhône-Alpes;Magasin;5;114,92;10;517,14;EUR
+27/05/2024;Enceinte;Audio;Auvergne-Rhône-Alpes;Magasin;8;74,9;5;569,24;EUR
+29/10/2024;Ordinateur portable;Informatique;Auvergne-Rhône-Alpes;En ligne;7;833,69;0;5835,83;EUR
+20/04/2024;Souris;Informatique;Île-de-France;En ligne;4;26,78;0;107,12;EUR
+04/04/2024;Casque audio;Audio;Île-de-France;En ligne;9;120,34;5;1028,91;EUR
+02/01/2024;Enceinte;Audio;Bretagne;En ligne;3;68,86;10;185,92;EUR
+16/10/2024;Enceinte;Audio;Bretagne;En ligne;1;73,68;10;66,31;EUR
+30/03/2024;Enceinte;Audio;Auvergne-Rhône-Alpes;En ligne;6;74,67;5;425,62;EUR
+24/08/2024;Smartphone;Téléphonie;Auvergne-Rhône-Alpes;Magasin;9;522,09;0;4698,81;EUR
+28/12/2024;Ordinateur portable;Informatique;Occitanie;En ligne;4;871,42;0;3485,68;EUR
+02/11/2024;Tablette;Informatique;Île-de-France;En ligne;7;395,65;5;2631,07;EUR
+20/12/2024;Casque audio;Audio;Auvergne-Rhône-Alpes;En ligne;6;110,2;5;628,14;EUR
+29/09/2024;Ordinateur portable;Informatique;Occitanie;Magasin;2;907,64;5;1724,52;EUR
+18/06/2024;Casque audio;Audio;Grand Est;En ligne;9;129,83;0;1168,47;EUR
+15/01/2024;Casque audio;Audio;Grand Est;En ligne;2;111,93;15;190,28;EUR
+28/02/2024;Casque audio;Audio;Occitanie;Magasin;4;121,74;0;486,96;EUR
+02/02/2024;Enceinte;Audio;Bretagne;En ligne;1;81,42;0;81,42;EUR
+30/11/2024;Souris;Informatique;Île-de-France;En ligne;9;25,56;0;230,04;EUR
+29/05/2024;Smartphone;Téléphonie;Auvergne-Rhône-Alpes;Magasin;8;503,02;5;3822,95;EUR
+12/07/2024;Smartphone;Téléphonie;Auvergne-Rhône-Alpes;;9;561,82;0;5056,38;EUR
+25/09/2024;Smartphone;Téléphonie;Occitanie;Magasin;7;517,54;5;3441,64;EUR
+26/12/2024;Smartphone;Téléphonie;Grand Est;Magasin;2;501,67;0;1003,34;EUR
+15/02/2024;Chargeur;Téléphonie;Grand Est;En ligne;8;20,33;0;162,64;EUR
+11/05/2024;Ordinateur portable;Informatique;Grand Est;Magasin;8;805,55;0;6444,4;EUR
+05/02/2024;Chargeur;Téléphonie;Grand Est;Magasin;3;20,74;10;56,0;EUR
+26/08/2024;Tablette;Informatique;;Magasin;7;383,52;5;2550,41;EUR
+05/03/2024;Chargeur;Téléphonie;Grand Est;En ligne;2;19,78;5;37,58;EUR
+03/05/2024;Souris;Informatique;Île-de-France;En ligne;3;24,71;0;74,13;EUR
+13/12/2024;Enceinte;Audio;Île-de-France;Magasin;2;80,07;0;160,14;EUR
+24/06/2024;Enceinte;Audio;Île-de-France;En ligne;7;79,08;0;553,56;EUR
+13/06/2024;Chargeur;Téléphonie;  OCCITANIE;Magasin;2;20,33;5;38,63;EUR
+19/01/2024;Casque audio;Audio;Occitanie;Magasin;8;115,31;10;830,23;EUR
+27/05/2024;Écran 27 pouces;Informatique;Grand Est;Magasin;5;255,77;5;1214,91;EUR
+25/10/2024;Casque audio;Audio;Occitanie;Magasin;4;115,23;0;460,92;EUR
+31/05/2024;Ordinateur portable;Informatique;Île-de-France ;En ligne;8;818,36;10;5892,19;EUR
+24/08/2024;Ordinateur portable;Informatique;Grand Est;En ligne;4;908,56;0;3634,24;EUR
+19/11/2024;Chargeur;Téléphonie;Occitanie;En ligne;8;20,62;0;164,96;EUR
+18/02/2024;Tablette;Informatique;Bretagne;Magasin;7;351,96;15;2094,16;EUR
+02/04/2024;Souris;Informatique;Bretagne;En ligne;3;23,28;0;69,84;EUR
+25/10/2024;Casque audio;Audio;Île-de-France;Magasin;1;121,87;15;103,59;EUR
+13/08/2024;Smartphone;Téléphonie;Bretagne;Magasin;1;526,65;5;500,32;EUR
+21/01/2024;Tablette;Informatique;Auvergne-Rhône-Alpes;En ligne;6;400,5;10;2162,7;EUR
+15/11/2024;Tablette;Informatique;Bretagne;En ligne;9;392,76;0;3534,84;EUR
+01/10/2024;Écran 27 pouces;Informatique;Auvergne-Rhône-Alpes;Magasin;6;285,05;0;1710,3;EUR
+15/11/2024;Écran 27 pouces;Informatique;Occitanie;En ligne;2;272,2;10;489,96;EUR
+20/08/2024;Casque audio;Audio;Bretagne;Magasin;5;108,87;15;462,7;EUR
+09/03/2024;Chargeur;Téléphonie;Grand Est;En ligne;1;19,52;0;19,52;EUR
+15/08/2024;Souris;Informatique;Auvergne-Rhône-Alpes;Magasin;8;23,59;15;160,41;EUR
+02/06/2024;Enceinte;Audio;Île-de-France;En ligne;6;75,59;0;453,54;EUR
+05/09/2024;Chargeur;Téléphonie;Auvergne-Rhône-Alpes;En ligne;4;17,55;5;66,69;EUR
+08/02/2024;Casque audio;Audio;Bretagne;En ligne;9;;10;965,36;EUR
+16/02/2024;Casque audio;Audio;Grand Est;Magasin;5;128,58;15;546,46;EUR
+13/07/2024;Enceinte;Audio;Bretagne;En ligne;6;74,38;15;379,34;EUR
+23/02/2024;Chargeur;Téléphonie;Occitanie;En ligne;4;17,25;0;69,0;EUR
+25/02/2024;Ordinateur portable;Informatique;Grand Est;En ligne;9;851,42;5;7279,64;EUR
+11/10/2024;Enceinte;Audio;Bretagne;Magasin;8;71,67;10;516,02;EUR
+22/09/2024;Ordinateur portable;Informatique;Occitanie;Magasin;1;891,26;5;846,7;EUR
+12/04/2024;Tablette;Informatique;Grand Est;Magasin;4;390,99;5;1485,76;EUR
+09/10/2024;Chargeur;Téléphonie;Bretagne;Magasin;9;20,32;15;155,45;EUR
+17/02/2024;Casque audio;Audio;Île-de-France;En ligne;4;130,02;0;520,08;EUR
+07/03/2024;Enceinte;Audio;Auvergne-Rhône-Alpes;;1;68,36;0;68,36;EUR
+26/05/2024;Smartphone;Téléphonie;Bretagne;Magasin;5;505,82;0;2529,1;EUR
+24/04/2024;Enceinte;Audio;  BRETAGNE;Magasin;3;81,25;10;219,38;EUR
+12/08/2024;Enceinte;Audio;Île-de-France;En ligne;2;;5;146,28;EUR
+04/11/2024;Smartphone;Téléphonie;Occitanie;Magasin;2;508,58;5;966,3;EUR
+23/05/2024;Casque audio;Audio;Grand Est;Magasin;9;123,75;5;1058,06;EUR
+16/03/2024;Souris;Informatique;Bretagne;Magasin;6;23,85;5;135,95;EUR
+31/08/2024;Casque audio;Audio;Auvergne-Rhône-Alpes;En ligne;1;117,57;0;117,57;EUR
+25/12/2024;Casque audio;Audio;Occitanie;Magasin;6;108,26;5;617,08;EUR
+02/10/2024;Tablette;Informatique;Bretagne;Magasin;3;412,42;0;1237,26;EUR
+31/10/2024;Casque audio;Audio;Grand Est ;Magasin;2;123,79;0;247,58;EUR
+18/11/2024;Smartphone;Téléphonie;Bretagne;Magasin;3;525,57;0;1576,71;EUR
+13/06/2024;Souris;Informatique;Auvergne-Rhône-Alpes;Magasin;3;23,49;5;66,95;EUR
+28/08/2024;Smartphone;Téléphonie;Auvergne-Rhône-Alpes;Magasin;2;502,59;0;1005,18;EUR
+19/02/2024;Chargeur;Téléphonie;Occitanie;Magasin;9;18,23;0;164,07;EUR
+06/03/2024;Smartphone;Téléphonie;Auvergne-Rhône-Alpes;Magasin;2;592,56;0;1185,12;EUR
+18/04/2024;Chargeur;Téléphonie;Île-de-France;Magasin;4;18,18;10;65,45;EUR
+27/11/2024;Écran 27 pouces;Informatique;Île-de-France;En ligne;3;237,02;10;639,95;EUR
+25/11/2024;Smartphone;Téléphonie;Auvergne-Rhône-Alpes;En ligne;3;556,48;0;1669,44;EUR
+23/07/2024;Smartphone;Téléphonie;Île-de-France;En ligne;6;516,03;0;3096,18;EUR
+31/03/2024;Ordinateur portable;Informatique;Auvergne-Rhône-Alpes;Magasin;9;783,8;10;6348,78;EUR
+03/02/2024;Casque audio;Audio;Occitanie;Magasin;8;120,75;5;917,7;EUR
+07/06/2024;Chargeur;Téléphonie;Auvergne-Rhône-Alpes;En ligne;5;18,29;5;86,88;EUR
+15/02/2024;Ordinateur portable;Informatique;Bretagne;Magasin;1;822,9;5;781,76;EUR
+12/08/2024;Chargeur;Téléphonie;Auvergne-Rhône-Alpes;En ligne;9;20,74;5;177,33;EUR
+08/10/2024;Casque audio;Audio;Grand Est;Magasin;7;129,56;0;906,92;EUR
+04/05/2024;Smartphone;Téléphonie;;Magasin;5;500,48;10;2252,16;EUR
+09/06/2024;Chargeur;Téléphonie;Île-de-France;En ligne;5;19,33;0;96,65;EUR
+28/09/2024;Ordinateur portable;Informatique;Auvergne-Rhône-Alpes;En ligne;9;898,05;5;7678,33;EUR
+10/10/2024;Casque audio;Audio;Île-de-France;En ligne;2;129,53;15;220,2;EUR
+04/01/2024;Ordinateur portable;Informatique;Bretagne;Magasin;3;830,47;10;2242,27;EUR
+18/06/2024;Écran 27 pouces;Informatique;Occitanie;Magasin;1;243,0;0;243,0;EUR
+02/09/2024;Smartphone;Téléphonie;Grand Est;En ligne;2;511,12;15;868,9;EUR
+16/09/2024;Casque audio;Audio;Auvergne-Rhône-Alpes;En ligne;6;124,47;0;746,82;EUR
+12/07/2024;Souris;Informatique;Île-de-France;Magasin;7;;0;189,63;EUR
+24/02/2024;Écran 27 pouces;Informatique;Grand Est;Magasin;5;277,87;10;1250,42;EUR
+27/01/2024;Tablette;Informatique;Auvergne-Rhône-Alpes;Magasin;5;;0;2031,75;EUR
+17/01/2024;Chargeur;Téléphonie;Auvergne-Rhône-Alpes;En ligne;2;18,86;10;33,95;EUR
+09/08/2024;Écran 27 pouces;Informatique;Occitanie;Magasin;9;279,98;0;2519,82;EUR
+14/06/2024;Smartphone;Téléphonie;Île-de-France;En ligne;1;543,9;15;462,31;EUR
+06/02/2024;Smartphone;Téléphonie;Occitanie;Magasin;3;564,81;0;1694,43;EUR
+04/10/2024;Écran 27 pouces;Informatique;Grand Est;En ligne;3;268,9;15;685,7;EUR
+01/08/2024;Smartphone;Téléphonie;Occitanie;Magasin;5;542,71;10;2442,2;EUR
+07/07/2024;Enceinte;Audio;Auvergne-Rhône-Alpes;En ligne;7;71,11;0;497,77;EUR
+08/01/2024;Casque audio;Audio;Grand Est;En ligne;8;108,6;5;825,36;EUR
+01/10/2024;Smartphone;Téléphonie;Bretagne;En ligne;8;520,24;5;3953,82;EUR
+28/06/2024;Souris;Informatique;Grand Est;En ligne;2;26,38;0;52,76;EUR
+29/04/2024;Écran 27 pouces;Informatique;Île-de-France;;9;257,31;15;1968,42;EUR
+18/05/2024;Tablette;Informatique;Bretagne;En ligne;5;;5;1767,57;EUR
+13/03/2024;Écran 27 pouces;Informatique;Auvergne-Rhône-Alpes;Magasin;9;265,12;0;2386,08;EUR
+20/01/2024;Casque audio;Audio;;Magasin;3;122,12;0;366,36;EUR
+03/02/2024;Ordinateur portable;Informatique;;En ligne;2;830,93;0;1661,86;EUR
+08/03/2024;Casque audio;Audio;Auvergne-Rhône-Alpes;Magasin;7;123,29;0;863,03;EUR
+24/09/2024;Souris;Informatique;Grand Est;Magasin;7;23,39;0;163,73;EUR
+16/12/2024;Ordinateur portable;Informatique;Auvergne-Rhône-Alpes;Magasin;1;788,76;0;788,76;EUR
+21/04/2024;Chargeur;Téléphonie;Île-de-France;En ligne;3;19,86;5;56,6;EUR
+02/12/2024;Casque audio;Audio;Île-de-France;En ligne;8;114,73;5;871,95;EUR
+13/08/2024;Tablette;Informatique;Occitanie;En ligne;3;413,02;10;1115,15;EUR
+06/12/2024;Smartphone;Téléphonie;Auvergne-Rhône-Alpes;Magasin;8;532,21;5;4044,8;EUR
+11/04/2024;Smartphone;Téléphonie;occitanie;Magasin;8;501,29;0;4010,32;EUR
+16/10/2024;Casque audio;Audio;Grand Est;En ligne;3;118,04;0;354,12;EUR
+14/04/2024;Enceinte;Audio;Auvergne-Rhône-Alpes;En ligne;7;77,29;0;541,03;EUR
+09/07/2024;Smartphone;Téléphonie;Grand Est;En ligne;2;549,73;5;1044,49;EUR
+25/10/2024;Smartphone;Téléphonie;Grand Est;Magasin;6;572,5;0;3435,0;EUR
+24/07/2024;Souris;Informatique;Bretagne;;1;23,72;5;22,53;EUR
+01/08/2024;Souris;Informatique;Bretagne;En ligne;9;26,5;0;238,5;EUR
+13/02/2024;Chargeur;Téléphonie;Grand Est;Magasin;6;19,8;0;118,8;EUR
+28/10/2024;Smartphone;Téléphonie;Île-de-France;Magasin;7;486,59;0;3406,13;EUR
+21/04/2024;Enceinte;Audio;;En ligne;8;70,37;0;562,96;EUR
+30/03/2024;Chargeur;Téléphonie;Bretagne;Magasin;5;20,44;5;97,09;EUR
+28/05/2024;Casque audio;Audio;Grand Est;En ligne;4;120,11;10;432,4;EUR
+23/01/2024;Tablette;Informatique;Île-de-France;Magasin;6;420,14;0;2520,84;EUR
+08/06/2024;Smartphone;Téléphonie;Auvergne-Rhône-Alpes;Magasin;8;555,98;0;4447,84;EUR
+04/04/2024;Ordinateur portable;Informatique;Grand Est;En ligne;9;909,55;5;7776,65;EUR
+19/06/2024;Chargeur;Téléphonie;Bretagne;En ligne;8;17,61;10;126,79;EUR
+16/03/2024;Casque audio;Audio;Grand Est;Magasin;4;123,12;0;492,48;EUR
+20/11/2024;Chargeur;Téléphonie;Bretagne;En ligne;3;19,57;5;55,77;EUR
+28/10/2024;Écran 27 pouces;Informatique;Île-de-France;Magasin;1;259,94;0;259,94;EUR
+28/08/2024;Ordinateur portable;Informatique;Occitanie;Magasin;7;838,74;15;4990,5;EUR
+28/02/2024;Smartphone;Téléphonie;Grand Est;;2;576,38;10;1037,48;EUR
+02/02/2024;Souris;Informatique;Auvergne-Rhône-Alpes;Magasin;3;23,83;5;67,92;EUR
+21/09/2024;Casque audio;Audio;Auvergne-Rhône-Alpes;Magasin;3;126,31;10;341,04;EUR
+27/08/2024;Tablette;Informatique;Grand Est;Magasin;9;400,2;0;3601,8;EUR
+21/08/2024;Écran 27 pouces;Informatique;Bretagne;Magasin;6;250,44;0;1502,64;EUR
+06/10/2024;Écran 27 pouces;Informatique;Grand Est;En ligne;1;259,01;0;259,01;EUR
+28/04/2024;Smartphone;Téléphonie;Grand Est;Magasin;1;;15;422,74;EUR
+02/12/2024;Ordinateur portable;Informatique;Auvergne-Rhône-Alpes;En ligne;8;845,61;5;6426,64;EUR
+06/08/2024;Souris;Informatique;Bretagne;En ligne;8;25,5;5;193,8;EUR
+28/08/2024;Casque audio;Audio;Île-de-France;Magasin;2;116,93;5;222,17;EUR
+12/07/2024;Ordinateur portable;Informatique;Île-de-France;En ligne;5;919,81;15;3909,19;EUR
+02/08/2024;Ordinateur portable;Informatique;Occitanie;Magasin;3;883,12;0;2649,36;EUR
+10/11/2024;Casque audio;Audio;Auvergne-Rhône-Alpes;Magasin;8;123,21;0;985,68;EUR
+03/12/2024;Écran 27 pouces;Informatique;Occitanie;Magasin;6;263,42;5;1501,49;EUR
+22/09/2024;Enceinte;Audio;Bretagne;Magasin;4;73,25;0;293,0;EUR
+07/06/2024;Casque audio;Audio;Occitanie;Magasin;6;109,24;15;557,12;EUR
+26/05/2024;Casque audio;Audio;Île-de-France;En ligne;9;130,7;0;1176,3;EUR
+14/01/2024;Casque audio;Audio;Auvergne-Rhône-Alpes;Magasin;9;110,55;0;994,95;EUR
+11/12/2024;Écran 27 pouces;Informatique;Occitanie;Magasin;3;281,17;15;716,98;EUR
+30/04/2024;Enceinte;Audio;Île-de-France;Magasin;6;73,0;0;438,0;EUR
+21/11/2024;Enceinte;Audio;Auvergne-Rhône-Alpes;Magasin;1;75,84;10;68,26;EUR
+05/03/2024;Souris;Informatique;Bretagne;Magasin;9;26,4;0;237,6;EUR
+27/01/2024;Smartphone;Téléphonie;Bretagne;En ligne;3;498,92;10;1347,08;EUR
+29/02/2024;Écran 27 pouces;Informatique;Bretagne;En ligne;2;244,49;5;464,53;EUR
+26/05/2024;Souris;Informatique;Île-de-France;En ligne;3;24,91;15;63,52;EUR
+28/01/2024;Écran 27 pouces;Informatique;;Magasin;2;268,62;15;456,65;EUR
+09/12/2024;Chargeur;Téléphonie;Grand Est;Magasin;6;19,77;0;118,62;EUR
+18/10/2024;Casque audio;Audio;Grand Est;En ligne;3;120,49;0;361,47;EUR
+09/12/2024;Chargeur;Téléphonie;Occitanie;En ligne;9;17,46;5;149,28;EUR
+16/11/2024;Chargeur;Téléphonie;Auvergne-Rhône-Alpes;En ligne;4;19,34;0;77,36;EUR
+28/10/2024;Souris;Informatique;Grand Est;Magasin;4;24,87;10;89,53;EUR
+26/04/2024;Écran 27 pouces;Informatique;Île-de-France;En ligne;1;243,0;10;218,7;EUR
+05/11/2024;Écran 27 pouces;Informatique;Occitanie;Magasin;3;240,09;0;720,27;EUR
+21/01/2024;Ordinateur portable;Informatique;Grand Est;Magasin;4;897,43;0;3589,72;EUR
+25/12/2024;Chargeur;Téléphonie;Bretagne;Magasin;1;19,12;0;19,12;EUR
+14/07/2024;Chargeur;Téléphonie;Auvergne-Rhône-Alpes;En ligne;9;18,25;0;164,25;EUR
+04/05/2024;Souris;Informatique;Île-de-France;Magasin;1;25,55;0;25,55;EUR
+18/03/2024;Casque audio;Audio;Grand Est;Magasin;5;113,41;0;567,05;EUR
+10/07/2024;Enceinte;Audio;Île-de-France;En ligne;9;79,08;10;640,55;EUR
+01/01/2024;Chargeur;Téléphonie;Île-de-France;Magasin;5;17,31;10;77,9;EUR
+15/05/2024;Tablette;Informatique;Grand Est;En ligne;9;357,84;0;3220,56;EUR
+20/07/2024;Smartphone;Téléphonie;Occitanie;Magasin;9;587,08;10;4755,35;EUR
+26/09/2024;Ordinateur portable;Informatique;Auvergne-Rhône-Alpes;;8;848,33;10;6107,98;EUR
+17/02/2024;Écran 27 pouces;Informatique;Île-de-France;En ligne;5;275,59;0;1377,95;EUR
+29/08/2024;Enceinte;Audio;Île-de-France;Magasin;8;79,26;0;634,08;EUR
+11/01/2024;Casque audio;Audio;Île-de-France;Magasin;5;112,63;0;563,15;EUR
+02/04/2024;Souris;Informatique;Occitanie;Magasin;7;25,93;0;181,51;EUR
+25/09/2024;Smartphone;Téléphonie;Auvergne-Rhône-Alpes;Magasin;7;;0;3855,32;EUR
+27/09/2024;Chargeur;Téléphonie;Île-de-France;Magasin;9;19,76;0;177,84;EUR
+21/06/2024;Écran 27 pouces;Informatique;Grand Est;En ligne;3;252,98;0;758,94;EUR
+04/07/2024;Enceinte;Audio;Île-de-France;En ligne;3;77,55;15;197,75;EUR
+13/06/2024;Smartphone;Téléphonie;Île-de-France;En ligne;1;576,32;5;547,5;EUR
+14/10/2024;Écran 27 pouces;Informatique;auvergne-rhône-alpes;En ligne;3;259,7;5;740,14;EUR
+12/12/2024;Enceinte;Audio;Île-de-France;Magasin;2;82,43;0;164,86;EUR
+27/04/2024;Ordinateur portable;Informatique;Occitanie;Magasin;3;869,77;10;2348,38;EUR
+07/06/2024;Casque audio;Audio;Occitanie;Magasin;6;109,24;15;557,12;EUR
+06/11/2024;Ordinateur portable;Informatique;Occitanie;Magasin;9;853,85;0;7684,65;EUR
+26/03/2024;Enceinte;Audio;Grand Est;En ligne;7;73,19;5;486,71;EUR
+17/06/2024;Tablette;Informatique;Bretagne;En ligne;6;415,52;0;2493,12;EUR
+21/07/2024;Casque audio;Audio;Île-de-France ;En ligne;6;124,5;5;709,65;EUR
+16/11/2024;Écran 27 pouces;Informatique;Auvergne-Rhône-Alpes;En ligne;2;272,31;5;517,39;EUR
+25/05/2024;Casque audio;Audio;Occitanie;En ligne;9;130,11;10;1053,89;EUR
+11/09/2024;Casque audio;Audio;Bretagne;En ligne;1;128,45;5;122,03;EUR
+23/05/2024;Souris;Informatique;Bretagne;En ligne;8;25,43;0;203,44;EUR
+30/11/2024;Chargeur;Téléphonie;Occitanie;En ligne;9;17,26;0;155,34;EUR
+30/05/2024;Écran 27 pouces;Informatique;Auvergne-Rhône-Alpes;Magasin;8;283,46;15;1927,53;EUR
+10/03/2024;Écran 27 pouces;Informatique;Île-de-France;En ligne;9;251,6;5;2151,18;EUR
+25/02/2024;Chargeur;Téléphonie;Occitanie;Magasin;8;17,31;15;117,71;EUR
+27/02/2024;Ordinateur portable;Informatique;Occitanie;En ligne;3;931,63;0;2794,89;EUR
+15/11/2024;Smartphone;Téléphonie;Grand Est;En ligne;2;517,9;5;984,01;EUR
+03/08/2024;Tablette;Informatique;Bretagne;Magasin;9;401,63;0;3614,67;EUR
+18/02/2024;Enceinte;Audio;Bretagne;Magasin;2;79,52;0;159,04;EUR
+28/12/2024;Ordinateur portable;Informatique;Auvergne-Rhône-Alpes;Magasin;1;841,2;10;757,08;EUR
+18/04/2024;Smartphone;Téléphonie;Auvergne-Rhône-Alpes;Magasin;9;498,93;10;4041,33;EUR
+06/04/2024;Casque audio;Audio;Auvergne-Rhône-Alpes;En ligne;9;130,47;0;1174,23;EUR
+15/02/2024;Chargeur;Téléphonie;Grand Est;En ligne;8;20,33;0;162,64;EUR
+12/01/2024;Ordinateur portable;Informatique;Grand Est;Magasin;1;821,72;0;821,72;EUR
+13/12/2024;Smartphone;Téléphonie;Grand Est;En ligne;7;572,5;5;3807,12;EUR
+30/06/2024;Écran 27 pouces;Informatique;Auvergne-Rhône-Alpes;En ligne;9;237,75;0;2139,75;EUR
+16/05/2024;Enceinte;Audio;Occitanie;En ligne;2;78,96;10;142,13;EUR
+17/04/2024;Casque audio;Audio;Bretagne ;Magasin;7;130,77;0;915,39;EUR
+12/04/2024;Écran 27 pouces;Informatique;Auvergne-Rhône-Alpes;En ligne;9;252,75;5;2161,01;EUR
+25/08/2024;Ordinateur portable;Informatique;Auvergne-Rhône-Alpes;Magasin;1;887,02;0;887,02;EUR
+16/01/2024;Chargeur;Téléphonie;Île-de-France;En ligne;4;20,0;0;80,0;EUR
+05/05/2024;Souris;Informatique;Île-de-France;Magasin;9;24,05;0;216,45;EUR
+14/06/2024;Chargeur;Téléphonie;Auvergne-Rhône-Alpes;En ligne;4;18,59;0;74,36;EUR
+21/07/2024;Ordinateur portable;Informatique;Auvergne-Rhône-Alpes;Magasin;9;850,77;0;7656,93;EUR
+27/09/2024;Tablette;Informatique;Grand Est;Magasin;8;423,64;0;3389,12;EUR
+29/05/2024;Tablette;Informatique;Occitanie;Magasin;5;361,3;0;1806,5;EUR
+04/06/2024;Souris;Informatique;;;6;23,19;5;132,18;EUR
+16/12/2024;Écran 27 pouces;Informatique;;En ligne;1;272,75;0;272,75;EUR
+17/09/2024;Smartphone;Téléphonie;auvergne-rhône-alpes;En ligne;9;490,82;0;4417,38;EUR
+26/03/2024;Écran 27 pouces;Informatique;Île-de-France;En ligne;7;282,68;15;1681,95;EUR
+08/02/2024;Casque audio;Audio;Auvergne-Rhône-Alpes;Magasin;3;127,31;10;343,74;EUR
+04/11/2024;Écran 27 pouces;Informatique;Bretagne;Magasin;5;264,87;0;1324,35;EUR
+28/07/2024;Souris;Informatique;Auvergne-Rhône-Alpes;En ligne;1;26,63;5;25,3;EUR
+04/11/2024;Chargeur;Téléphonie;bretagne;Magasin;3;18,92;0;56,76;EUR
+11/05/2024;Souris;Informatique;Bretagne;En ligne;8;23,4;10;168,48;EUR
+16/10/2024;Casque audio;Audio;Grand Est;En ligne;3;118,04;0;354,12;EUR
+09/12/2024;Souris;Informatique;Bretagne;Magasin;4;24,07;5;91,47;EUR
+01/10/2024;Chargeur;Téléphonie;Auvergne-Rhône-Alpes;En ligne;5;19,97;0;99,85;EUR
+12/07/2024;Casque audio;Audio;Bretagne;En ligne;6;109,92;5;626,54;EUR
+04/09/2024;Chargeur;Téléphonie;Grand Est;En ligne;3;19,54;5;55,69;EUR
+15/05/2024;Enceinte;Audio;Auvergne-Rhône-Alpes;Magasin;6;69,37;0;416,22;EUR
+01/03/2024;Chargeur;Téléphonie;Grand Est;Magasin;2;17,46;0;34,92;EUR
+25/02/2024;Tablette;Informatique;Île-de-France;Magasin;3;416,32;0;1248,96;EUR
+20/10/2024;Tablette;Informatique;Bretagne;En ligne;3;374,99;0;1124,97;EUR
+31/10/2024;Ordinateur portable;Informatique;Grand Est;En ligne;8;883,68;0;7069,44;EUR
+30/01/2024;Chargeur;Téléphonie;Auvergne-Rhône-Alpes;En ligne;5;19,44;0;97,2;EUR
+26/12/2024;Écran 27 pouces;Informatique;Île-de-France;Magasin;5;242,63;0;1213,15;EUR
+14/06/2024;Écran 27 pouces;Informatique;Grand Est;Magasin;3;263,38;5;750,63;EUR
+20/05/2024;Tablette;Informatique;Bretagne;En ligne;1;394,13;0;394,13;EUR
+13/12/2024;Souris;Informatique;Grand Est;En ligne;4;23,51;10;84,64;EUR
+14/07/2024;Smartphone;Téléphonie;Île-de-France;Magasin;7;;0;3429,37;EUR
+23/05/2024;Smartphone;Téléphonie;Île-de-France;En ligne;7;576,94;0;4038,58;EUR
+20/07/2024;Écran 27 pouces;Informatique;Île-de-France;En ligne;2;256,43;0;512,86;EUR
+23/01/2024;Chargeur;Téléphonie;Occitanie;En ligne;9;17,55;10;142,16;EUR
+13/05/2024;Souris;Informatique;Auvergne-Rhône-Alpes;En ligne;5;23,66;0;118,3;EUR
+10/07/2024;Smartphone;Téléphonie;Grand Est;Magasin;1;539,15;5;512,19;EUR
+27/01/2024;Enceinte;Audio;Auvergne-Rhône-Alpes;Magasin;8;80,41;0;643,28;EUR
+22/03/2024;Écran 27 pouces;Informatique;Occitanie;En ligne;2;238,39;10;429,1;EUR
+02/04/2024;Souris;Informatique;Auvergne-Rhône-Alpes;En ligne;1;23,36;10;21,02;EUR
+22/11/2024;Chargeur;Téléphonie;  BRETAGNE;Magasin;5;17,42;5;82,74;EUR
+19/09/2024;Chargeur;Téléphonie;Île-de-France;En ligne;3;20,07;0;60,21;EUR
+01/01/2024;Ordinateur portable;Informatique;Grand Est;Magasin;4;858,35;0;3433,4;EUR
+20/06/2024;Souris;Informatique;Bretagne;En ligne;6;27,2;0;163,2;EUR
+13/04/2024;Ordinateur portable;Informatique;Occitanie;En ligne;9;789,31;5;6748,6;EUR
+11/05/2024;Chargeur;Téléphonie;Occitanie;Magasin;4;19,4;0;77,6;EUR
+19/09/2024;Casque audio;Audio;Grand Est;En ligne;5;108,35;5;514,66;EUR
+29/08/2024;Enceinte;Audio;Grand Est;En ligne;1;72,58;0;72,58;EUR
+16/07/2024;Tablette;Informatique;Grand Est;En ligne;9;370,76;5;3170,0;EUR
+02/12/2024;Casque audio;Audio;Île-de-France;En ligne;8;114,73;5;871,95;EUR
+03/12/2024;Écran 27 pouces;Informatique;Occitanie;Magasin;6;263,42;5;1501,49;EUR
+06/11/2024;Écran 27 pouces;Informatique;Grand Est;Magasin;8;257,62;5;1957,91;EUR
+22/02/2024;Casque audio;Audio;Île-de-France;En ligne;7;130,7;0;914,9;EUR
+19/09/2024;Tablette;Informatique;Île-de-France;Magasin;2;400,73;5;761,39;EUR
+14/02/2024;Casque audio;Audio;Bretagne;Magasin;1;111,55;0;111,55;EUR
+31/03/2024;Ordinateur portable;Informatique;Bretagne;Magasin;6;870,46;5;4961,62;EUR
+20/04/2024;Souris;Informatique;Occitanie;Magasin;6;24,14;15;123,11;EUR
+08/08/2024;Casque audio;Audio;Grand Est;Magasin;4;116,74;15;396,92;EUR
+10/02/2024;Chargeur;Téléphonie;Auvergne-Rhône-Alpes;Magasin;6;18,34;5;104,54;EUR
+02/11/2024;Écran 27 pouces;Informatique;Île-de-France;Magasin;2;241,72;0;483,44;EUR

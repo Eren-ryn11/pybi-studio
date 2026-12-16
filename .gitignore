@@ -1,0 +1,16 @@
+# Environnements virtuels
+.venv/
+venv/
+# Fichiers Python compilés et caches de tests
+__pycache__/
+*.pyc
+.pytest_cache/
+# Clés secrètes (clé API Groq) : seul l'exemple .streamlit/secrets.toml.example est publié
+.streamlit/secrets.toml
+.env
+*.key
+# Fichiers système
+.DS_Store
+# Outils d'assistant de code locaux (liens vers .venv, cassés ailleurs)
+.agents/
+.claude/

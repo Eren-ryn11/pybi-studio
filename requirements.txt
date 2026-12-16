@@ -1,0 +1,18 @@
+# Interface web
+streamlit>=1.40
+# Manipulation des données
+pandas>=2.2
+# Lecture des fichiers Excel (.xlsx)
+openpyxl>=3.1
+# Graphiques interactifs
+plotly>=5.24
+# Machine Learning
+scikit-learn>=1.5
+# Appels HTTP à l'IA Groq (mode guide, Data Story)
+requests>=2.31
+# Data Story : images des graphiques pour le PDF et le PowerPoint (pur Python, sans navigateur)
+matplotlib>=3.8
+# Data Story : export PDF
+fpdf2>=2.7
+# Data Story : export PowerPoint
+python-pptx>=1.0
